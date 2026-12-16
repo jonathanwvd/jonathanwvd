@@ -13,8 +13,7 @@ Porto Alegre, Brazil · [Resume](https://jonathanwvd.github.io/resume/) · [Goog
 
 ## Skills
 
-- **Hard:** Python (10+ years) · machine learning (8+) · AI tools, used heavily and deliberately in daily work (4 years) · process control and control-loop monitoring (9+) · state estimation, Kalman filters (7+) · optimization (8+)
-- **Tools:** MATLAB · Modelica · industrial process simulators (e.g., Aspen HYSYS, AVEVA)
+- **Hard:** Python, MATLAB, Modelica (10+ years) · industrial process simulators, e.g., Aspen HYSYS, AVEVA (10+) · process control, control-loop monitoring and optimization (10+) · machine learning (8+) · state estimation, Kalman filters (8+) · AI tools, used heavily and deliberately in daily work (4+)
 - **Soft:** problem solving · attention to detail · domain knowledge · sustained deep focus · initiative · organized, well-documented work
 - **Languages:** Portuguese (native) · English (fluent)
 
