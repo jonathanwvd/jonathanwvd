@@ -1,20 +1,21 @@
 # Jonathan Dambros
 
-**Ph.D. in process control · Ph.D.-level knowledge to break the LLMs of the leading AI labs**
+**Ph.D. in Chemical Engineering (Process Control) · LLM Evaluation: expert task creation and team lead**
 
 Porto Alegre, Brazil · [Resume](https://jonathanwvd.github.io/resume/) · [Google Scholar](https://scholar.google.com/citations?user=A2428LgAAAAJ&hl=en) · [jonathanwvd@gmail.com](mailto:jonathanwvd@gmail.com)
 
 ## Overview
 
-- **LLM evaluation.** Worked with several of the world's leading AI labs across many projects: Ph.D.-level tasks and rubrics in chemical engineering and process control, plus coding and computational tasks that frontier models still fail. Led a team of 30+ experts, on both in-house and client data platforms.
+- **LLM evaluation.** Worked with several of the world's leading AI labs across many projects: created Ph.D.-level tasks, rubrics, evaluation environments and graders in chemical engineering, process control and scientific computing that frontier models still fail. Led a team of 30+ experts on both in-house and client data platforms.
 - **Researcher.** 10+ years in process control and monitoring at UFRGS (GIMSCOP). 20+ publications, 300+ citations.
 - **Programmer.** 10+ years of Python: scientific libraries, data pipelines and web tools running in industry.
 - **Open source.** [awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets), a curated collection of public industrial datasets with ~600 GitHub stars.
 
 ## Skills
 
-- **Soft:** problem solving · attention to detail · domain knowledge · sustained deep focus · initiative · organized, well-documented work
 - **Hard:** Python (10+ years) · machine learning (8+) · AI tools, used heavily and deliberately in daily work (4 years) · process control and control-loop monitoring (9+) · state estimation, Kalman/LQR (7+) · optimization (8+)
+- **Soft:** problem solving · attention to detail · domain knowledge · sustained deep focus · initiative · organized, well-documented work
+- **Languages:** Portuguese (native) · English (fluent)
 
 ## Education
 
