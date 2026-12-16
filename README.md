@@ -6,7 +6,7 @@ Porto Alegre, Brazil · [Resume](https://jonathanwvd.github.io/resume/) · [Goog
 
 ## Overview
 
-- **LLM evaluation.** Write expert-level tasks that are fair and that frontier models still fail, and lead a team of 30+ doing the same, across many projects for several of the world's largest AI labs.
+- **LLM evaluation.** Worked with several of the world's leading AI labs across many projects: Ph.D.-level tasks and rubrics in chemical engineering and process control, plus coding and computational tasks that frontier models still fail. Led a team of 30+ experts, on both in-house and client data platforms.
 - **Researcher.** 10+ years in process control and monitoring at UFRGS (GIMSCOP). 20+ publications, 300+ citations.
 - **Programmer.** 10+ years of Python: scientific libraries, data pipelines and web tools running in industry.
 - **Open source.** [awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets), a curated collection of public industrial datasets with ~600 GitHub stars.
@@ -15,14 +15,6 @@ Porto Alegre, Brazil · [Resume](https://jonathanwvd.github.io/resume/) · [Goog
 
 - **Soft:** problem solving · attention to detail · domain knowledge · sustained deep focus · initiative · organized, well-documented work
 - **Hard:** Python (10+ years) · machine learning (8+) · AI tools, used heavily and deliberately in daily work (4 years) · process control and control-loop monitoring (9+) · state estimation, Kalman/LQR (7+) · optimization (8+)
-
-## Research
-
-- Oscillation and valve stiction detection in control loops
-- State estimation with Kalman filters
-- Predictive maintenance
-- Machine learning for process monitoring
-- Applied to refineries and offshore oil and gas, mainly with Petrobras
 
 ## Education
 
